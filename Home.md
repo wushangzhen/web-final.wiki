@@ -1,6 +1,6 @@
 Welcome to the Video Library Hub wiki!
 # Video Library Hub
-This is a place where professors post their reserved digital materials for student to preview lessons, do homework and review for exams. And for each student to collect required materials of all his professors in his own Video Library Hub account.  
+This is a place where professors post their reserved digital materials for student to preview lessons, do homework and review for exams. Enable students to collect required materials from all his professors in his own Video Library Hub account.  
 
 ## Aiming Problem + Propose Description
 Sometimes it was hard for student to remember and collect all the reserved videos by their professors of each courses and got lost in too many opened Chrome tabs. This Video library Hub provide a platform for student that they can get all these digital materials at one stop, and save the ones needed for their own study use. Also, Video Library Hub give professors a place to post their reserved videos online anytime they like, rather than sent group emails or post a link on Piazza, they won't worry this get flushed by other information.
