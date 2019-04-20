@@ -20,6 +20,9 @@ Each Student user has their distinguished account to `watch` videos that reserve
 Each Admin user has their distinguished account to maintain other users' accounts in this website. Apart from managing the website itself, they are able to change other users' personal information, such that their names, post or liked videos. In addition, they are able to delete users in the other two roles if necessary.
 
 ## Demo Helper
+### Heroku Link
+https://web-final-project.herokuapp.com/
+
 ### First Step: Register a Faculty account
 Register a `Faculty` account and deploy reserved videos for students. 
   Informations Needed for Faculty Users - Here is three examples for a `Faculty` to add in add-video page:
@@ -50,6 +53,7 @@ Register a `Faculty` account and deploy reserved videos for students.
   Explanation for the article, please refer to: https://www.geeksforgeeks.org/bubble-sort/
   title:
   Algorithms: Bubble Sort
+
 ### Second Step: Register a Student or Admin account
 Register a `Student` account to explore your Video Library Hub!
 
