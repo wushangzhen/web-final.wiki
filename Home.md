@@ -6,7 +6,7 @@ The project is aiming to provide a platform for student's course registration at
 
 ## Roles
 ### Faculty
-    Have their distinguished account to deploy available courses online before the opening of course registration.
+Have their distinguished account to deploy available courses online before the opening of course registration.
 
 ### Student
 ### Admin
