@@ -50,7 +50,7 @@ Register a `Faculty` account and deploy reserved videos for students.
   Explanation for the article, please refer to: https://www.geeksforgeeks.org/bubble-sort/
   title:
   Algorithms: Bubble Sort
-### Second Step
+### Second Step: Register a Student or Admin account
 Register a `Student` account to explore your Video Library Hub!
 
 
