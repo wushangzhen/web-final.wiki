@@ -24,31 +24,31 @@ Each Admin user has their distinguished account to maintain other users' account
 Register a `Faculty` account and deploy reserved videos for students. 
 Informations Needed for Faculty Users - Here is three examples for a `Faculty` to add in add-video page:
 1)
-`videoId `
+videoId: 
 pVfj6mxhdMw
-`channelTitle
+channelTitle:
 Computer Science
-`description`
+description:
 This is an explanation of Dijkstra’s algorithm for finding the shortest path between one vertex in a graph and another.  Indeed, this explains how Dijkstra’s shortest path algorithm generates a set of information that includes the shortest paths from a starting vertex and every other vertex in the graph.
-`title`
+title:
 Dijkstra’s Shortest Path Algorithm
 2)
-`videoId `
+videoId:
 AfSk24UTFS8
-`channelTitle`
+channelTitle:
 MIT OpenCourseWare
-`description`
+description:
 MIT 6.006 Introduction to Algorithms
-`title`
+title:
 Topological Sort
 3)
-`videoId `
+videoId:
 6Gv8vg0kcHc
-`channelTitle`
+channelTitle:
 HackerRank
-`description`
+description:
 Explanation for the article, please refer to: https://www.geeksforgeeks.org/bubble-sort/
-`title`
+title:
 Algorithms: Bubble Sort
 ### Second Step
 Register a `Student` account to explore your Video Library Hub!
