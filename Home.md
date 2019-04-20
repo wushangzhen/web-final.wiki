@@ -17,7 +17,7 @@ Each Student user has their distinguished account to `watch` videos that reserve
   In order to achieve the prerequisite and get additional tutorials, they can also `search` videos in their own home page. In the result page, there's a list of 5 related tutorials available, and they can always `like` the helpful ones into their own video list.
 
 ### Admin
-Each Admin user has their distinguished account to maintain other users' accounts in this website. Apart from managing the website itself, they are able to change other users' personal informations, such that their names, post or liked videos. Apart from that, they are able to delete users in the other two roles if necessary.
+Each Admin user has their distinguished account to maintain other users' accounts in this website. Apart from managing the website itself, they are able to change other users' personal information, such that their names, post or liked videos. In addition, they are able to delete users in the other two roles if necessary.
 
 ## Demo Helper
 ### First Step: Register a Faculty account
